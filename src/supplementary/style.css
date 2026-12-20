@@ -61,3 +61,10 @@ pre {
   white-space: pre-wrap;
   word-break: break-word;
 }
+
+body.what-i-do-page {
+  max-width: 65ch;
+  margin: 0 auto;
+  padding-inline: 2rem;
+  text-align: center;
+}
