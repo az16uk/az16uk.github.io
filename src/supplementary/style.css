@@ -68,3 +68,8 @@ body.what-i-do-page {
   padding-inline: 2rem;
   text-align: center;
 }
+
+ws-widget[type="status"] {
+  display: block;
+  zoom: 0.8;
+}
