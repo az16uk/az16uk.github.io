@@ -68,12 +68,3 @@ body.what-i-do-page {
   padding-inline: 2rem;
   text-align: center;
 }
-
-ws-widget[type="status"] {
-  display: inline-block !important;
-  width: fit-content !important;
-  max-width: 100%;
-  border: 1px solid #888;
-  padding: 6px;
-  box-sizing: border-box;
-}
