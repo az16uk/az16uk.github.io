@@ -68,3 +68,15 @@ body.what-i-do-page {
   padding-inline: 2rem;
   text-align: center;
 }
+
+.status-widget-wrap {
+  width: 360px;       /* space it occupies */
+  overflow: hidden;
+}
+
+.status-widget-wrap ws-widget {
+  display: block;
+  transform: scale(0.75); /* 75% size */
+  transform-origin: top left;
+  width: 480px;       /* original width ÷ 0.75 */
+}
